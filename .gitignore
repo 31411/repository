@@ -1,0 +1,25 @@
+# Build outputs
+Objects/
+Listings/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Generated
+oled_demo.gif
+simulate_oled.py
+application_desc.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
